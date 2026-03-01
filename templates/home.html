@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block content %}
+<p>Welcome! Choose an option:</p>
+<ul>
+    <li><a href="{% url 'register' %}">Register</a></li>
+    <li><a href="{% url 'login' %}">Login</a></li>
+    <li><a href="{% url 'activity-list-create' %}">View Activities</a></li>
+</ul>
+{% endblock %}

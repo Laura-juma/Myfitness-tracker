@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Fitness Tracker</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+  <div class="container">
+    <h1>My Fitness Tracker</h1>
+    {% block content %}{% endblock %}
+   </div>
+   <script src="{% static 'js/script.js' %}"></script>
+</body>
+</html>
